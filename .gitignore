@@ -20,3 +20,6 @@ Thumbs.db
 .DS_Store
 __pycache__/
 *.pyc
+
+# Cloudflare Pages build output (tools/build_pages.py)
+site/
